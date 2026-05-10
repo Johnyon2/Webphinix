@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phoenixopia Solution | High-end tech products</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        phoenixOrange: '#F27022', /* የሎጎው ብርቱካናማ ቀለም */
+                        phoenixGreen: '#8DB67E',  /* የጽሁፉ አረንጓዴ ቀለም */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-slate-50 font-sans selection:bg-phoenixOrange selection:text-white">
+
+    <nav class="fixed w-full backdrop-blur-md bg-white/90 z-50 border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <div class="flex items-center space-x-2">
+                <svg class="w-8 h-8 text-phoenixOrange" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2L2 22h20L12 2zm0 5l5.5 13h-11L12 7z"/>
+                </svg>
+                <div class="text-2xl font-black tracking-tighter text-gray-900">
+                    PHOENIXOPIA
+                </div>
+            </div>
+            
+            <div class="hidden md:flex space-x-10 text-sm font-bold text-gray-600">
+                <a href="#services" class="hover:text-phoenixOrange transition-colors">Services</a>
+                <a href="#projects" class="hover:text-phoenixOrange transition-colors">Projects</a>
+                <a href="#about" class="hover:text-phoenixOrange transition-colors">About Us</a>
+            </div>
+
+            <button class="border-2 border-phoenixOrange text-phoenixOrange px-6 py-2 rounded-md text-sm font-bold hover:bg-phoenixOrange hover:text-white transition-all shadow-sm">
+                Get To Know Us
+            </button>
+        </div>
+    </nav>
+
+    <main class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex flex-col items-center justify-center text-center px-4">
+        
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-tr from-phoenixOrange/20 to-phoenixGreen/20 rounded-full blur-3xl -z-10 opacity-70"></div>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold text-phoenixGreen tracking-tight leading-[1.1] mb-6 max-w-4xl">
+            High-end <br class="hidden md:block" />
+            <span class="text-gray-900">tech products</span>
+        </h1>
+        
+        <p class="mt-6 text-lg md:text-xl text-gray-600 max-w-2xl mb-10 leading-relaxed font-medium">
+            Established by a team of experts in digital transformation and technology. We bring your corporate endeavors to life.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            <button class="bg-phoenixOrange text-white px-8 py-4 rounded-md font-bold hover:bg-orange-600 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
+                Explore Our Solutions
+            </button>
+            <button class="bg-white text-gray-900 border-2 border-gray-200 px-8 py-4 rounded-md font-bold hover:border-phoenixGreen hover:text-phoenixGreen transition-all shadow-sm">
+                Request a Call Back
+            </button>
+        </div>
+    </main>
+
+</body>
+</html>
